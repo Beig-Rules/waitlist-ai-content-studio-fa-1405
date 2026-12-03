@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>استودیو محتوای هوش مصنوعی | لیست انتظار</title>
+<style>
+:root{--bg:#0a0a0a;--fg:#f5f5f5;--muted:#888}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,sans-serif;background:var(--bg);color:var(--fg);line-height:1.7;display:flex;min-height:100vh;align-items:center;justify-content:center}
+.card{max-width:480px;padding:3rem 2rem;border:1px solid #222;text-align:center}
+h1{font-size:2rem;font-weight:300;margin-bottom:1rem}
+p{color:var(--muted);margin-bottom:1.5rem}
+input{width:100%;padding:0.8rem;margin-bottom:1rem;background:#111;border:1px solid #333;color:#fff;font-size:1rem}
+button{width:100%;padding:0.9rem;background:#fff;color:#000;border:none;font-weight:500;cursor:pointer}
+.note{font-size:0.85rem;color:var(--muted);margin-top:1.5rem}
+</style>
+</head>
+<body>
+<div class="card">
+<h1>استودیو محتوای AI</h1>
+<p>تولید محتوای فارسی حرفه‌ای با هوش مصنوعی. به زودی آماده می‌شود.</p>
+<form onsubmit="event.preventDefault();alert('ثبت شدید!');">
+<input type="email" placeholder="ایمیل شما" required>
+<button type="submit">ورود به لیست انتظار</button>
+</form>
+<p class="note">اطلاع‌رسانی اولیه فقط برای اعضای لیست ارسال می‌شود.</p>
+</div>
+</body>
+</html>
